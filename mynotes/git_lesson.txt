@@ -1,0 +1,19 @@
+Git 
+- version control system *(vcs)
+- keeps a record of changes that you make on your code 
+
+Git commands (common ones)
+cd (change directory) 
+ls (list)
+pwd (print working directory)
+~ (tild) = home directory 
+mkdir (make directory)
+
+git ini (git initiate)
+git status
+
+mv (move) = mv source destination
+. = current directory
+.. = parent of my current directory
+
+git commit -m "commit message"
