@@ -16,4 +16,11 @@ mv (move) = mv source destination
 . = current directory
 .. = parent of my current directory
 
+git add <file(s)>
 git commit -m "commit message"
+git push
+git pull
+
+git log --oneline
+git checkout <ip yakhona>
+
